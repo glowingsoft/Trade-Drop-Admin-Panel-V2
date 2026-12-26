@@ -119,3 +119,4 @@ firebase-debug.log
 .turbo
 branch_structure.json
 temp_interactive_push.bat
+config.bat
